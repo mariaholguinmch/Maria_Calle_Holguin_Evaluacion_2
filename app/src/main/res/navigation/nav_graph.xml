@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.maria_calle_holguin_evaluacion_2.ui.home.HomeFragment"
+        android:label="@string/title_home"/>
+
+    <fragment
+        android:id="@+id/manageQuotesFragment"
+        android:name="com.example.maria_calle_holguin_evaluacion_2.ui.manage.ManageQuotesFragment"
+        android:label="@string/title_manage"/>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.maria_calle_holguin_evaluacion_2.ui.settings.SettingsFragment"
+        android:label="@string/title_settings"/>
+</navigation>

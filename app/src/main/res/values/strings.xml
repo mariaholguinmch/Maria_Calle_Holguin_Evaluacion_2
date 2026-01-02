@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Citas</string>
+    <string name="title_home">Citas</string>
+    <string name="title_manage">Gestión de citas</string>
+    <string name="title_settings">Configuraciones</string>
+    <string name="quote">Cita</string>
+    <string name="author">Autor</string>
+    <string name="add">Agregar</string>
+    <string name="add_plus">AGREGAR +</string>
+    <string name="create_new_quote">Crea una nueva cita</string>
+    <string name="delete">Eliminar</string>
+    <string name="allow_delete_on_home">Permitir eliminar citas en el inicio</string>
+    <string name="no_quotes">Sin citas disponibles</string>
+    <string name="confirm_delete">¿Eliminar esta cita? (Deshacer)</string>
+</resources>
